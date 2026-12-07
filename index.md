@@ -8,4 +8,4 @@ How is your day going?
 
 **Also enjoy a picture of my cat:**
 
-![She's so cute right?](./Pictures/cat1.jpeg)
+![She's so cute right?](./Pictures/cat2.jpeg)

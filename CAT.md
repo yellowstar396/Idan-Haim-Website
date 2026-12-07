@@ -1,4 +1,4 @@
-Welcome, fellow cat lover
+Welcome!
 
 Here are the promised pictures:
 

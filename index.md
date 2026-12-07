@@ -4,7 +4,7 @@ How is your day going?
 
 [The secret website](https://yellowstar396.github.io/Idan-Haim-Website/secret-page)
 
-> ^ Click on the link to find some more cool stuff
+> ^ Click on this link to find some more cool stuff
 
 **Also enjoy a picture of my cat:**
 

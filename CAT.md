@@ -8,3 +8,5 @@ She loves exploring, so we sometimes take her on hikes with us :)
 ___
 
 ![I also like this one](./Pictures/cat4.jpeg)
+
+Here she's just sleeping

@@ -5,7 +5,7 @@ Here are the promised pictures:
 ![I like this one](./Pictures/cat3.jpeg)
 
 She loves exploring, so we sometimes take her on hikes with us :)
-___
+---
 
 ![I also like this one](./Pictures/cat4.jpeg)
 
